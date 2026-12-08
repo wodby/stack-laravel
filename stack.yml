@@ -3,6 +3,10 @@ icon: laravel
 docs: https://wodby.com/docs/2.0/stacks/catalog/laravel/
 title: Laravel
 category: frameworks
+# Laravel Go and Laravel Rust name this stack in variantOf: the catalog suggests the three to each other.
+variantDescription: >-
+  Choose this for Laravel in PHP: the full Laravel ecosystem and its packages, served by PHP-FPM and Nginx with
+  MariaDB.
 
 services:
 - name: php
